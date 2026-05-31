@@ -1,0 +1,73 @@
+﻿@page
+@model PortFolio.Pages.ProjectModel
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<PortFolio.Pages.ProjectModel> Localizer
+@{
+}
+
+
+<body>
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <h1 class="display-4">@Localizer["Title"]</h1>
+            <div class="list">
+
+                <a asp-page="/FoxnFoxes" class="item">
+                    <div class="text">
+                        <h2>FoxnFoxes</h2>
+                        <p>@Localizer["FoxnFoxesDescr"]</p>
+                    </div>
+                    <img src="image.png" alt="Fox n Foxes">
+                </a>
+
+                <a asp-page="/EnderCS" class="item reverse">
+                    <div class="text">
+                        <h2>Ender.CS</h2>
+                        <p>@Localizer["EnderDescr"]</p>
+                    </div>
+                    <img src="/lib/Enders.CS/ENDERS_MENU_00.png" alt="Ender.CS">
+                </a>
+
+                <a asp-page="/Whiplash" class="item">
+                    <div class="text">
+                        <h2>Whiplash</h2>
+                        <p>@Localizer["WhiplashDescr"]</p>
+                    </div>
+                    <img src="/lib/Whiplash/WhiplashMain.png" alt="Whiplash">
+                </a>
+
+                <a asp-page="/JVTheque" class="item reverse">
+                    <div class="text">
+                        <h2>JVThèque</h2>
+                        <p>@Localizer["JVthequeDescr"]</p>
+                    </div>
+                    <img src="image2.jpg" alt="JVthèque">
+                </a>
+
+                <a asp-page="/WizSlash" class="item">
+                    <div class="text">
+                        <h2>WizSlash</h2>
+                        <p>@Localizer["WizSlashDescr"]</p>
+                    </div>
+                    <img src="/lib/WizSlash/CHARA_WIZSLASH.png" alt="Wizslash">
+                </a>
+
+                <a asp-page="WestShire" class="item reverse">
+                    <div class="text">
+                        <h2>WestShire</h2>
+                        <p>@Localizer["WestShireDescr"]</p>
+                    </div>
+                    <img src="/lib/WestShire/Screen_00_Logo.png" alt="WestShire">
+                </a>
+
+                <a asp-page="Rewind" class="item">
+                    <div class="text">
+                        <h2>Rewind</h2>
+                        <p>@Localizer["RewindDescr"]</p>
+                    </div>
+                    <img src="/lib/Rewind/REWIND__01.jpg" alt="Rewind">
+                </a>
+
+            </div>
+    </div>
+</body>

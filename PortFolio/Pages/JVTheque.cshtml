@@ -1,0 +1,96 @@
+﻿@page
+@model PortFolio.Pages.JVThequeModel
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<PortFolio.Pages.JVThequeModel> Localizer
+@{
+}
+
+<main class="project-page project-website">
+    <section class="hero">
+        <h1>JV Thèque</h1>
+        <p>@Localizer["Pitch"]</p>
+    </section>
+
+    <section class="section">
+        <div>
+            <h2>@Localizer["WebSitePages"]</h2>
+            <div class="cards pages-cards">
+                <article class="card page-card">
+                    <img src="/lib/JVtheque/MainPage.png" alt="">
+                    <h3>Accueil</h3>
+                    <p>
+                        @Localizer["MainCardDescr"]
+                    </p>
+                </article>
+                <article class="card page-card">
+                    <img src="/lib/JVtheque/GamePage.png" alt="">
+                    <h3>Games</h3>
+                    <p>
+                        @Localizer["GameCardDescr"]
+                    </p>
+                </article>
+
+                <article class="card page-card">
+                    <img src="/lib/JVtheque/FantasyLifeFRPage.png" alt="">
+                    <h3>Projets</h3>
+                    <p>
+                        @Localizer["FantasyLifeCardDescr"]
+                    </p>
+                </article>
+
+                <article class="card page-card">
+                    <img src="/lib/JVtheque/LimbusPage.png" alt="">
+                    <h3>Projets</h3>
+                    <p>
+                        @Localizer["LimbusDescr"]
+                    </p>
+                </article>
+
+                <article class="card page-card">
+                    <div class="page-images">
+                        <img src="/lib/JVtheque/PersonapageFlipCards.png" alt="">
+                        <img src="/lib/JVtheque/PersonapageFlipCards2.png" alt="">
+                    </div>
+                    <h3>Projets</h3>
+                    <p>
+                        @Localizer["PersonaDescr"]
+                    </p>
+                </article>
+            </div>
+
+            <h2>@Localizer["FeatureCards"]</h2>
+
+            <div class="cards features-cards">
+
+                <article class="card feature-card">
+                    <h3>@Localizer["LinkName"]</h3>
+                    <p>
+                        @Localizer["LinkDescr"]
+                    </p>
+                </article>
+
+                <article class="card feature-card">
+                    <h3>@Localizer["PopUpName"]</h3>
+                    <p>
+                        @Localizer["PopUpDescr"]
+                    </p>
+                </article>
+
+                <article class="card feature-card">
+                    <h3>@Localizer["CardsName"]</h3>
+                    <p>
+                        @Localizer["CardsDescr"]
+                    </p>
+                </article>
+
+
+
+            </div>
+
+           
+
+        </div>
+
+
+    </section>
+</main>

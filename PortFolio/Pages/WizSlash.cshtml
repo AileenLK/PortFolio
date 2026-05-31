@@ -1,0 +1,20 @@
+﻿@page
+@model PortFolio.Pages.WizSlashModel
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<PortFolio.Pages.WizSlashModel> Localizer
+@{
+}
+
+<main class="project-page game-adventure">
+    <section class="hero">
+        <h1>WizSlash</h1>
+        <p>@Localizer["Pitch"]</p>
+    </section>
+
+    <section class="section">
+        <div>
+            <h2>@Localizer["Gameplay"]</h2>
+            <p>A</p>
+        </div>
+    </section>
+</main>

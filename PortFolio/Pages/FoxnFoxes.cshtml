@@ -1,0 +1,35 @@
+﻿@page
+@model PortFolio.Pages.FoxnFoxesModel
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<PortFolio.Pages.FoxnFoxesModel> Localizer
+@{
+}
+
+<main class="project-page game-idle">
+    <section class="hero">
+        <h1>Fox'n Foxes'</h1>
+        <p>@Localizer["Pitch"]</p>
+    </section>
+
+    <section class="section">
+        <div class="cards">
+            <div class="card">
+                <video src="~/lib/FoxnFoxes/20250830-1245-10.9132032.mp4"
+                       controls
+                       playsinline
+                       preload="metadata"
+                       class="video">
+                </video>
+                
+            </div>
+            <div class="card">
+                <h2>@Localizer["Gameplay"]</h2>
+                
+            </div>
+            <div class="card">
+                <h2>@Localizer["Improvement"]</h2>
+            </div>
+        </div>
+
+    </section>
+</main>

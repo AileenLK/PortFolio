@@ -1,0 +1,27 @@
+﻿@page
+@model PortFolio.Pages.AboutMeModel
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<PortFolio.Pages.AboutMeModel> Localizer
+@{
+}
+<body>
+    <h1 class="display-4 text-center"> @Localizer["AboutTitle"] </h1>
+
+       
+    <div class="card" style="border:1px; border-radius:12px; padding:15px; text-align:center; transition:0.2s;">
+
+        <h3 class="display-4 text-center" style="font-size:1.4em;">@Localizer["Presentation"]</h3>
+
+        <h4 class="display-4 text-center title-text" style="font-size:1.2em; font-weight:bold;">EMAIL</h4>
+        <h5 class="display-4 text-center" style="font-size:1.2em;"> alexischarpis@gmail.com </h5>
+
+        <h4 class="display-4 text-center title-text" style="font-size:1.2em; font-weight:bold;">@Localizer["Phone"]</h4>
+        <h5 class="display-4 text-center" style="font-size:1.2em;"> 06 10 49 19 91 </h5>
+
+
+        <a asp-append-version="true" href="~/files/CV_CHARPENTIER.pdf" download class="btn btn-primary">
+            @Localizer["DownloadCV"]</a>
+    
+    </div>
+
+</body>

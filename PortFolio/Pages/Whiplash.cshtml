@@ -1,0 +1,20 @@
+﻿@page
+@model PortFolio.Pages.WhiplashModel
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<PortFolio.Pages.WhiplashModel> Localizer
+@{
+}
+
+<main class="project-page game-fps">
+    <section class="hero">
+        <h1>Whiplash</h1>
+        <p>@Localizer["Pitch"]</p>
+    </section>
+
+    <section class="section">
+        <div>
+            <h2>@Localizer["Gameplay"]</h2>
+            <p>A</p>
+        </div>
+    </section>
+</main>
